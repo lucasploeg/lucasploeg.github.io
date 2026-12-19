@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="nl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacyverklaring | Vehicle Hub</title>
+<link rel="stylesheet" href="../style.css">
+<main>
+  <nav><a href="./">Vehicle Hub</a></nav>
+  <h1>Privacyverklaring</h1>
+  <p>Deze verklaring beschrijft de verwerking van Google-gebruikersgegevens door Vehicle Hub.</p>
+  <h2>Toegang en gebruik</h2>
+  <p>Met toestemming van de gebruiker gebruikt Vehicle Hub de Gmail API via de OAuth-scope <code>gmail.modify</code>. Bij wachtwoordherstel zoekt de applicatie naar recente resetberichten van specifieke voertuigfabrikanten en controleert zij de afzender en het ontvangstmoment. Zij leest de inhoud van passende berichten om de resetlink te vinden en controleert of deze naar het verwachte fabrikantendomein verwijst. Deze gegevens worden uitsluitend gebruikt om de koppeling met het voertuigaccount te herstellen. De huidige implementatie verzendt, verwijdert of wijzigt geen Gmail-berichten.</p>
+  <h2>Opslag en beveiliging</h2>
+  <p>Gmail OAuth-tokens worden versleuteld bewaard in de afgeschermde applicatieomgeving om de toegang automatisch te vernieuwen. De resetberichten en resetlinks worden tijdens herstel verwerkt en niet als documenten gearchiveerd. Operationele statusmeldingen worden bijgehouden om het herstel te kunnen controleren. De beheerder beheert de applicatieomgeving.</p>
+  <h2>Delen van gegevens</h2>
+  <p>Vehicle Hub gebruikt Google voor toegang tot Gmail en de officiële resetpagina van de voertuigfabrikant om het herstel uit te voeren. Gmail-gegevens worden niet verkocht, gebruikt voor advertenties of voor training van AI-modellen. De openbare informatiepagina ontvangt geen Gmail-gegevens.</p>
+  <h2>Bewaartermijn en verwijdering</h2>
+  <p>OAuth-tokens worden bewaard zolang de koppeling nodig is. Resetberichten blijven in de mailbox onder beheer van de gebruiker. De beheerder beheert de operationele logbestanden en kan op verzoek opgeslagen tokens en herstelinformatie verwijderen.</p>
+  <h2>Toestemming intrekken</h2>
+  <p>Gebruikers kunnen Gmail-toegang intrekken via hun <a href="https://myaccount.google.com/connections">Google-accountverbindingen</a>. Automatisch wachtwoordherstel via Gmail werkt daarna niet meer. De beheerder kan eerder opgeslagen tokens afzonderlijk verwijderen.</p>
+  <h2>Google-beleid</h2>
+  <p>Het gebruik van Google-gebruikersgegevens is onderworpen aan het <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, inclusief de Limited Use-vereisten.</p>
+  <h2>Contact</h2>
+  <p>Neem bij vragen contact op met de beheerder via het ondersteuningsadres op het Google-toestemmingsscherm.</p>
+</main>
+</html>
